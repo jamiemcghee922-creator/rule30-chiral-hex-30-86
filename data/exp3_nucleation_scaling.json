@@ -1,0 +1,165 @@
+{
+  "n_trials_per_W": 300,
+  "by_W": {
+    "32": {
+      "W": 32,
+      "T": 384,
+      "n_hexagons": 300,
+      "n_ll_seams": 900,
+      "n_breathers": 8,
+      "p_seam": 0.00889,
+      "p_seam_ci95": [
+        0.00451,
+        0.01744
+      ],
+      "hex_with_ge1_breather": 8,
+      "obs_0_1_2_3": [
+        292,
+        8,
+        0,
+        0
+      ],
+      "exp_binom_0_1_2_3": [
+        292.07,
+        7.86,
+        0.07,
+        0.0
+      ],
+      "species_counts": {
+        "S": 5,
+        "A_L": 2,
+        "A_R": 1,
+        "OTHER": 0
+      }
+    },
+    "64": {
+      "W": 64,
+      "T": 384,
+      "n_hexagons": 300,
+      "n_ll_seams": 900,
+      "n_breathers": 8,
+      "p_seam": 0.00889,
+      "p_seam_ci95": [
+        0.00451,
+        0.01744
+      ],
+      "hex_with_ge1_breather": 8,
+      "obs_0_1_2_3": [
+        292,
+        8,
+        0,
+        0
+      ],
+      "exp_binom_0_1_2_3": [
+        292.07,
+        7.86,
+        0.07,
+        0.0
+      ],
+      "species_counts": {
+        "S": 7,
+        "A_L": 1,
+        "A_R": 0,
+        "OTHER": 0
+      }
+    },
+    "128": {
+      "W": 128,
+      "T": 768,
+      "n_hexagons": 300,
+      "n_ll_seams": 900,
+      "n_breathers": 5,
+      "p_seam": 0.00556,
+      "p_seam_ci95": [
+        0.00238,
+        0.01294
+      ],
+      "hex_with_ge1_breather": 5,
+      "obs_0_1_2_3": [
+        295,
+        5,
+        0,
+        0
+      ],
+      "exp_binom_0_1_2_3": [
+        295.03,
+        4.94,
+        0.03,
+        0.0
+      ],
+      "species_counts": {
+        "S": 2,
+        "A_L": 1,
+        "A_R": 2,
+        "OTHER": 0
+      }
+    },
+    "256": {
+      "W": 256,
+      "T": 1536,
+      "n_hexagons": 300,
+      "n_ll_seams": 900,
+      "n_breathers": 4,
+      "p_seam": 0.00444,
+      "p_seam_ci95": [
+        0.00173,
+        0.01137
+      ],
+      "hex_with_ge1_breather": 4,
+      "obs_0_1_2_3": [
+        296,
+        4,
+        0,
+        0
+      ],
+      "exp_binom_0_1_2_3": [
+        296.02,
+        3.96,
+        0.02,
+        0.0
+      ],
+      "species_counts": {
+        "S": 2,
+        "A_L": 1,
+        "A_R": 1,
+        "OTHER": 0
+      }
+    }
+  },
+  "global_tests": {
+    "total_hexagons": 1200,
+    "total_ll_seams": 3600,
+    "total_breathers": 25,
+    "pooled_p_seam": 0.00694,
+    "pooled_ci95": [
+      0.00471,
+      0.01023
+    ],
+    "pooled_species": {
+      "S": 16,
+      "A_L": 5,
+      "A_R": 4,
+      "OTHER": 0
+    },
+    "pooled_obs_0_1_2_3": [
+      1175,
+      25,
+      0,
+      0
+    ],
+    "pooled_exp_binom_0_1_2_3": [
+      1175.17,
+      24.65,
+      0.17,
+      0.0
+    ],
+    "binom_gof_chi2_df1": 0.1777,
+    "binom_gof_p": 0.6734,
+    "const_W_homogeneity_chi2": 2.0543,
+    "const_W_homogeneity_p": 0.5612,
+    "reject_invW_chi2": 6.5,
+    "reject_invW_p": 0.08966,
+    "reject_linW_chi2": 37.55,
+    "reject_linW_p": 3.52e-08
+  }
+}

@@ -1,0 +1,1601 @@
+{
+  "verification": {
+    "rule30_c20_match": true,
+    "rule86_mirror_exact": true
+  },
+  "W": 64,
+  "T": 512,
+  "single_seed": {
+    "same": {
+      "free": {
+        "density": 0.5078,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0059,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": null
+      },
+      "glued": {
+        "density": 0.5018,
+        "lock_frac_p32": 0.0,
+        "zlib_ratio": 0.1962,
+        "sec0_L_lock": 0.0,
+        "sec0_R_lock": 0.0,
+        "sec1_L_lock": 0.0,
+        "sec1_R_lock": 0.0,
+        "d3_sym": null
+      },
+      "neutral_wall": {
+        "density": 0.5,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0029,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": null
+      },
+      "xor_seam": {
+        "density": 0.4999,
+        "lock_frac_p32": 0.0,
+        "zlib_ratio": 0.1962,
+        "sec0_L_lock": 0.0,
+        "sec0_R_lock": 0.0,
+        "sec1_L_lock": 0.0,
+        "sec1_R_lock": 0.0,
+        "d3_sym": null
+      },
+      "or_seam": {
+        "density": 0.5033,
+        "lock_frac_p32": 0.0,
+        "zlib_ratio": 0.196,
+        "sec0_L_lock": 0.0,
+        "sec0_R_lock": 0.0,
+        "sec1_L_lock": 0.0,
+        "sec1_R_lock": 0.0,
+        "d3_sym": null
+      }
+    },
+    "alt": {
+      "free": {
+        "density": 0.5078,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0065,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": {
+          "rot3_exact": true,
+          "mirror_exact": false
+        }
+      },
+      "glued": {
+        "density": 0.5,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0029,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": {
+          "rot3_exact": true,
+          "mirror_exact": false
+        }
+      },
+      "neutral_wall": {
+        "density": 0.5,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0029,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": {
+          "rot3_exact": true,
+          "mirror_exact": false
+        }
+      },
+      "xor_seam": {
+        "density": 0.5,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0029,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": {
+          "rot3_exact": true,
+          "mirror_exact": false
+        }
+      },
+      "or_seam": {
+        "density": 0.5028,
+        "lock_frac_p32": 0.1641,
+        "zlib_ratio": 0.3704,
+        "sec0_L_lock": 0.3438,
+        "sec0_R_lock": 0.0,
+        "sec1_L_lock": 0.0,
+        "sec1_R_lock": 0.3125,
+        "d3_sym": {
+          "rot3_exact": true,
+          "mirror_exact": false
+        }
+      }
+    },
+    "triplet": {
+      "free": {
+        "density": 0.5039,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0085,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": null
+      },
+      "glued": {
+        "density": 0.5,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.009,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": null
+      },
+      "neutral_wall": {
+        "density": 0.4948,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0084,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": null
+      },
+      "xor_seam": {
+        "density": 0.502,
+        "lock_frac_p32": 1.0,
+        "zlib_ratio": 0.0131,
+        "sec0_L_lock": 1.0,
+        "sec0_R_lock": 1.0,
+        "sec1_L_lock": 1.0,
+        "sec1_R_lock": 1.0,
+        "d3_sym": null
+      },
+      "or_seam": {
+        "density": 0.5017,
+        "lock_frac_p32": 0.1094,
+        "zlib_ratio": 0.4749,
+        "sec0_L_lock": 0.3438,
+        "sec0_R_lock": 0.0,
+        "sec1_L_lock": 0.0,
+        "sec1_R_lock": 0.0,
+        "d3_sym": null
+      }
+    }
+  },
+  "random_ensemble": {
+    "same": {
+      "free": {
+        "n_trials": 30,
+        "density_mean": 0.5078,
+        "density_std": 0.0,
+        "lock_frac_mean": 1.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 0.0064,
+        "near_seam_0_1_lock": 1.0,
+        "near_seam_1_2_lock": 1.0,
+        "near_seam_0_1_rho": 0.5625,
+        "near_seam_1_2_rho": 0.5625
+      },
+      "glued": {
+        "n_trials": 30,
+        "density_mean": 0.5003,
+        "density_std": 0.0007,
+        "lock_frac_mean": 0.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 1.0009,
+        "near_seam_0_1_lock": 0.0,
+        "near_seam_1_2_lock": 0.0,
+        "near_seam_0_1_rho": 0.4995,
+        "near_seam_1_2_rho": 0.4998
+      },
+      "neutral_wall": {
+        "n_trials": 30,
+        "density_mean": 0.5,
+        "density_std": 0.0,
+        "lock_frac_mean": 1.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 0.0029,
+        "near_seam_0_1_lock": 1.0,
+        "near_seam_1_2_lock": 1.0,
+        "near_seam_0_1_rho": 0.5,
+        "near_seam_1_2_rho": 0.5
+      },
+      "xor_seam": {
+        "n_trials": 30,
+        "density_mean": 0.5,
+        "density_std": 0.0009,
+        "lock_frac_mean": 0.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 1.0009,
+        "near_seam_0_1_lock": 0.0,
+        "near_seam_1_2_lock": 0.0,
+        "near_seam_0_1_rho": 0.5003,
+        "near_seam_1_2_rho": 0.5004
+      },
+      "or_seam": {
+        "n_trials": 30,
+        "density_mean": 0.5034,
+        "density_std": 0.0008,
+        "lock_frac_mean": 0.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 1.0009,
+        "near_seam_0_1_lock": 0.0,
+        "near_seam_1_2_lock": 0.0,
+        "near_seam_0_1_rho": 0.5249,
+        "near_seam_1_2_rho": 0.5284
+      }
+    },
+    "alt": {
+      "free": {
+        "n_trials": 30,
+        "density_mean": 0.5078,
+        "density_std": 0.0,
+        "lock_frac_mean": 1.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 0.0069,
+        "near_seam_0_1_lock": 1.0,
+        "near_seam_1_2_lock": 1.0,
+        "near_seam_0_1_rho": 0.625,
+        "near_seam_1_2_rho": 0.5
+      },
+      "glued": {
+        "n_trials": 30,
+        "density_mean": 0.502,
+        "density_std": 0.0013,
+        "lock_frac_mean": 0.9914,
+        "lock_frac_std": 0.0463,
+        "zlib_mean": 0.018,
+        "near_seam_0_1_lock": 0.9792,
+        "near_seam_1_2_lock": 1.0,
+        "near_seam_0_1_rho": 0.5303,
+        "near_seam_1_2_rho": 0.5
+      },
+      "neutral_wall": {
+        "n_trials": 30,
+        "density_mean": 0.5,
+        "density_std": 0.0,
+        "lock_frac_mean": 1.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 0.0029,
+        "near_seam_0_1_lock": 1.0,
+        "near_seam_1_2_lock": 1.0,
+        "near_seam_0_1_rho": 0.5,
+        "near_seam_1_2_rho": 0.5
+      },
+      "xor_seam": {
+        "n_trials": 30,
+        "density_mean": 0.5006,
+        "density_std": 0.0007,
+        "lock_frac_mean": 1.0,
+        "lock_frac_std": 0.0,
+        "zlib_mean": 0.0051,
+        "near_seam_0_1_lock": 1.0,
+        "near_seam_1_2_lock": 1.0,
+        "near_seam_0_1_rho": 0.5146,
+        "near_seam_1_2_rho": 0.5
+      },
+      "or_seam": {
+        "n_trials": 30,
+        "density_mean": 0.5035,
+        "density_std": 0.001,
+        "lock_frac_mean": 0.0593,
+        "lock_frac_std": 0.052,
+        "zlib_mean": 0.9836,
+        "near_seam_0_1_lock": 0.0,
+        "near_seam_1_2_lock": 0.275,
+        "near_seam_0_1_rho": 0.5336,
+        "near_seam_1_2_rho": 0.521
+      }
+    },
+    "triplet": {
+      "free": {
+        "n_trials": 30,
+        "density_mean": 0.4987,
+        "density_std": 0.001,
+        "lock_frac_mean": 0.8366,
+        "lock_frac_std": 0.1147,
+        "zlib_mean": 0.1112,
+        "near_seam_0_1_lock": 0.7,
+        "near_seam_1_2_lock": 0.7,
+        "near_seam_0_1_rho": 0.5424,
+        "near_seam_1_2_rho": 0.5492
+      },
+      "glued": {
+        "n_trials": 30,
+        "density_mean": 0.4941,
+        "density_std": 0.0017,
+        "lock_frac_mean": 0.7123,
+        "lock_frac_std": 0.096,
+        "zlib_mean": 0.1971,
+        "near_seam_0_1_lock": 0.5958,
+        "near_seam_1_2_lock": 0.5708,
+        "near_seam_0_1_rho": 0.5056,
+        "near_seam_1_2_rho": 0.5064
+      },
+      "neutral_wall": {
+        "n_trials": 30,
+        "density_mean": 0.4912,
+        "density_std": 0.0017,
+        "lock_frac_mean": 0.8622,
+        "lock_frac_std": 0.1265,
+        "zlib_mean": 0.0788,
+        "near_seam_0_1_lock": 0.8125,
+        "near_seam_1_2_lock": 0.7833,
+        "near_seam_0_1_rho": 0.4202,
+        "near_seam_1_2_rho": 0.4848
+      },
+      "xor_seam": {
+        "n_trials": 30,
+        "density_mean": 0.4993,
+        "density_std": 0.0012,
+        "lock_frac_mean": 0.7351,
+        "lock_frac_std": 0.0597,
+        "zlib_mean": 0.1558,
+        "near_seam_0_1_lock": 0.6083,
+        "near_seam_1_2_lock": 0.6333,
+        "near_seam_0_1_rho": 0.4954,
+        "near_seam_1_2_rho": 0.5607
+      },
+      "or_seam": {
+        "n_trials": 30,
+        "density_mean": 0.4982,
+        "density_std": 0.0019,
+        "lock_frac_mean": 0.033,
+        "lock_frac_std": 0.0364,
+        "zlib_mean": 0.9494,
+        "near_seam_0_1_lock": 0.0,
+        "near_seam_1_2_lock": 0.0,
+        "near_seam_0_1_rho": 0.5273,
+        "near_seam_1_2_rho": 0.5235
+      }
+    }
+  },
+  "damage": {
+    "same": {
+      "glued": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.5182291666666666,
+            "sector_final_damage": [
+              0.515625,
+              0.484375,
+              0.53125,
+              0.390625,
+              0.546875,
+              0.640625
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.5260416666666666,
+            "sector_final_damage": [
+              0.53125,
+              0.578125,
+              0.46875,
+              0.53125,
+              0.53125,
+              0.515625
+            ],
+            "vL_mean": -0.3333333333333333,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.453125,
+            "sector_final_damage": [
+              0.546875,
+              0.484375,
+              0.421875,
+              0.484375,
+              0.3125,
+              0.46875
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.49416666666666664,
+            "sector_final_damage": [
+              0.493125,
+              0.493125,
+              0.4775,
+              0.491875,
+              0.500625,
+              0.50875
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4935416666666667,
+            "sector_final_damage": [
+              0.5075,
+              0.50625,
+              0.5025,
+              0.474375,
+              0.470625,
+              0.5
+            ],
+            "vL_mean": -0.18666666666666665,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.5067708333333333,
+            "sector_final_damage": [
+              0.5025,
+              0.506875,
+              0.49375,
+              0.504375,
+              0.516875,
+              0.51625
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "neutral_wall": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.26666666666666666,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.2733333333333333,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "xor_seam": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4895833333333333,
+            "sector_final_damage": [
+              0.53125,
+              0.515625,
+              0.5,
+              0.390625,
+              0.546875,
+              0.453125
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.484375,
+            "sector_final_damage": [
+              0.5,
+              0.546875,
+              0.515625,
+              0.46875,
+              0.453125,
+              0.421875
+            ],
+            "vL_mean": -0.3333333333333333,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4947916666666667,
+            "sector_final_damage": [
+              0.40625,
+              0.546875,
+              0.515625,
+              0.5625,
+              0.4375,
+              0.5
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4963541666666667,
+            "sector_final_damage": [
+              0.495625,
+              0.483125,
+              0.506875,
+              0.499375,
+              0.5,
+              0.493125
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.5005208333333333,
+            "sector_final_damage": [
+              0.476875,
+              0.51,
+              0.493125,
+              0.50625,
+              0.498125,
+              0.51875
+            ],
+            "vL_mean": -0.22133333333333333,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4954166666666666,
+            "sector_final_damage": [
+              0.478125,
+              0.496875,
+              0.498125,
+              0.49875,
+              0.485,
+              0.515625
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "or_seam": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4583333333333333,
+            "sector_final_damage": [
+              0.484375,
+              0.515625,
+              0.40625,
+              0.5,
+              0.390625,
+              0.453125
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.5390625,
+            "sector_final_damage": [
+              0.546875,
+              0.484375,
+              0.515625,
+              0.546875,
+              0.515625,
+              0.625
+            ],
+            "vL_mean": -0.4666666666666667,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4973958333333333,
+            "sector_final_damage": [
+              0.515625,
+              0.5625,
+              0.453125,
+              0.40625,
+              0.5625,
+              0.484375
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4990625,
+            "sector_final_damage": [
+              0.495625,
+              0.505,
+              0.500625,
+              0.500625,
+              0.516875,
+              0.475625
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.5014583333333333,
+            "sector_final_damage": [
+              0.495625,
+              0.524375,
+              0.500625,
+              0.495,
+              0.505,
+              0.488125
+            ],
+            "vL_mean": -0.22266666666666668,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.4954166666666667,
+            "sector_final_damage": [
+              0.493125,
+              0.5075,
+              0.49375,
+              0.49625,
+              0.484375,
+              0.4975
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      }
+    },
+    "alt": {
+      "glued": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.26666666666666666,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0078125,
+            "sector_final_damage": [
+              0.0,
+              0.046875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.6,
+            "mean_final_damage": 0.002604166666666666,
+            "sector_final_damage": [
+              0.00875,
+              0.006875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.88,
+            "mean_final_damage": 0.0024999999999999996,
+            "sector_final_damage": [
+              0.0075,
+              0.0075,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.312,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.006979166666666665,
+            "sector_final_damage": [
+              0.02375,
+              0.018125,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "neutral_wall": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.26666666666666666,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.27466666666666667,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "xor_seam": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.26666666666666666,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.003958333333333333,
+            "sector_final_damage": [
+              0.004375,
+              0.019375,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0022916666666666667,
+            "sector_final_damage": [
+              0.005625,
+              0.008125,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.29733333333333334,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0021875,
+            "sector_final_damage": [
+              0.004375,
+              0.00875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "or_seam": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.28125,
+            "sector_final_damage": [
+              0.40625,
+              0.375,
+              0.0,
+              0.0,
+              0.359375,
+              0.546875
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.13020833333333334,
+            "sector_final_damage": [
+              0.453125,
+              0.328125,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": -0.36666666666666664,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.15885416666666666,
+            "sector_final_damage": [
+              0.40625,
+              0.546875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.36270833333333335,
+            "sector_final_damage": [
+              0.49375,
+              0.45,
+              0.12,
+              0.1525,
+              0.45625,
+              0.50375
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.68,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.27083333333333337,
+            "sector_final_damage": [
+              0.485,
+              0.4475,
+              0.139375,
+              0.02,
+              0.20125,
+              0.331875
+            ],
+            "vL_mean": -0.252,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.36,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.21177083333333335,
+            "sector_final_damage": [
+              0.413125,
+              0.404375,
+              0.194375,
+              0.04625,
+              0.05375,
+              0.15875
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      }
+    },
+    "triplet": {
+      "glued": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.026041666666666668,
+            "sector_final_damage": [
+              0.0,
+              0.15625,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0078125,
+            "sector_final_damage": [
+              0.0,
+              0.046875,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.26666666666666666,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0026041666666666665,
+            "sector_final_damage": [
+              0.0,
+              0.015625,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.05635416666666667,
+            "sector_final_damage": [
+              0.00125,
+              0.33625,
+              0.000625,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0515625,
+            "sector_final_damage": [
+              0.000625,
+              0.305,
+              0.00375,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.31199999999999994,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.056354166666666664,
+            "sector_final_damage": [
+              0.018125,
+              0.3175,
+              0.0025,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "neutral_wall": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.26666666666666666,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.27466666666666667,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 0.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "xor_seam": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.052083333333333336,
+            "sector_final_damage": [
+              0.0,
+              0.3125,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.015625,
+            "sector_final_damage": [
+              0.0,
+              0.09375,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.26666666666666666,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0546875,
+            "sector_final_damage": [
+              0.0,
+              0.328125,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.08291666666666668,
+            "sector_final_damage": [
+              0.005,
+              0.48625,
+              0.00625,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.06739583333333334,
+            "sector_final_damage": [
+              0.003125,
+              0.39375,
+              0.0075,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.2773333333333333,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.05385416666666666,
+            "sector_final_damage": [
+              0.0025,
+              0.314375,
+              0.00625,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      },
+      "or_seam": {
+        "single_seed": {
+          "left_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.21354166666666666,
+            "sector_final_damage": [
+              0.4375,
+              0.109375,
+              0.0,
+              0.0,
+              0.171875,
+              0.5625
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.11458333333333333,
+            "sector_final_damage": [
+              0.40625,
+              0.28125,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": 0.03333333333333333,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 1,
+            "leak_left_seam_5_0": 0.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.0,
+            "sector_final_damage": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        },
+        "random": {
+          "left_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 1.0,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.351875,
+            "sector_final_damage": [
+              0.47875,
+              0.410625,
+              0.160625,
+              0.188125,
+              0.38875,
+              0.484375
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          },
+          "centre": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.52,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.23614583333333333,
+            "sector_final_damage": [
+              0.44,
+              0.38875,
+              0.235,
+              0.010625,
+              0.1025,
+              0.24
+            ],
+            "vL_mean": -0.24533333333333335,
+            "vR_mean": 1.0
+          },
+          "right_near": {
+            "n_trials": 25,
+            "leak_left_seam_5_0": 0.4,
+            "leak_right_seam_0_1": 1.0,
+            "mean_final_damage": 0.21416666666666667,
+            "sector_final_damage": [
+              0.396875,
+              0.36625,
+              0.2875,
+              0.025,
+              0.03625,
+              0.173125
+            ],
+            "vL_mean": null,
+            "vR_mean": null
+          }
+        }
+      }
+    }
+  }
+}

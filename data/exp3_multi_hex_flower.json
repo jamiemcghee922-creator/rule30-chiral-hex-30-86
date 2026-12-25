@@ -1,0 +1,323 @@
+{
+  "exp2b": {
+    "checkerboard_101010": {
+      "cone_glued": {
+        "same": {
+          "density_outer_half": 0.4952,
+          "outer_alt_stripe_frac": 0.8312
+        },
+        "alt": {
+          "density_outer_half": 0.5004,
+          "outer_alt_stripe_frac": 0.8438
+        },
+        "triplet": {
+          "density_outer_half": 0.4961,
+          "outer_alt_stripe_frac": 0.7271
+        }
+      },
+      "eq_ring": {
+        "same": {
+          "density_outer_half": 0.4916,
+          "outer_alt_stripe_frac": 0.5,
+          "sector_densities": [
+            0.5,
+            0.483,
+            0.5,
+            0.483,
+            0.5,
+            0.483
+          ]
+        },
+        "alt": {
+          "density_outer_half": 0.4921,
+          "outer_alt_stripe_frac": 0.5375,
+          "sector_densities": [
+            0.502,
+            0.482,
+            0.502,
+            0.482,
+            0.502,
+            0.482
+          ]
+        },
+        "triplet": {
+          "density_outer_half": 0.4887,
+          "outer_alt_stripe_frac": 0.4958,
+          "sector_densities": [
+            0.492,
+            0.495,
+            0.483,
+            0.496,
+            0.491,
+            0.476
+          ]
+        }
+      }
+    },
+    "single_100000": {
+      "cone_glued": {
+        "same": {
+          "density_outer_half": 0.3306,
+          "outer_alt_stripe_frac": 0.5062
+        },
+        "alt": {
+          "density_outer_half": 0.4117,
+          "outer_alt_stripe_frac": 0.6802
+        },
+        "triplet": {
+          "density_outer_half": 0.4108,
+          "outer_alt_stripe_frac": 0.525
+        }
+      },
+      "eq_ring": {
+        "same": {
+          "density_outer_half": 0.4939,
+          "outer_alt_stripe_frac": 0.5167,
+          "sector_densities": [
+            0.493,
+            0.496,
+            0.498,
+            0.491,
+            0.491,
+            0.494
+          ]
+        },
+        "alt": {
+          "density_outer_half": 0.4909,
+          "outer_alt_stripe_frac": 0.4833,
+          "sector_densities": [
+            0.5,
+            0.486,
+            0.494,
+            0.476,
+            0.506,
+            0.483
+          ]
+        },
+        "triplet": {
+          "density_outer_half": 0.4892,
+          "outer_alt_stripe_frac": 0.5042,
+          "sector_densities": [
+            0.479,
+            0.492,
+            0.487,
+            0.496,
+            0.493,
+            0.489
+          ]
+        }
+      }
+    }
+  },
+  "exp3": {
+    "W": 32,
+    "T": 320,
+    "n_trials": 15,
+    "runs": {
+      "same": {
+        "none": {
+          "density_mean": 0.5001,
+          "lock_frac_mean": 0.0,
+          "zlib_mean": 1.0006,
+          "centre_flip_hexes_reached_mean": 1.0,
+          "ycorner_flip_hexes_reached_mean": 1.0,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "y_corner_xor": {
+          "density_mean": 0.4999,
+          "lock_frac_mean": 0.0,
+          "zlib_mean": 1.0006,
+          "centre_flip_hexes_reached_mean": 7.0,
+          "ycorner_flip_hexes_reached_mean": 7.0,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "y_corner_maj": {
+          "density_mean": 0.5016,
+          "lock_frac_mean": 0.5684,
+          "zlib_mean": 0.3894,
+          "centre_flip_hexes_reached_mean": 1.0,
+          "ycorner_flip_hexes_reached_mean": 1.0,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "edge_mid_xor": {
+          "density_mean": 0.499,
+          "lock_frac_mean": 0.6952,
+          "zlib_mean": 0.2602,
+          "centre_flip_hexes_reached_mean": 2.0,
+          "ycorner_flip_hexes_reached_mean": 1.0,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "alt": {
+        "none": {
+          "density_mean": 0.5043,
+          "lock_frac_mean": 0.9913,
+          "zlib_mean": 0.0244,
+          "centre_flip_hexes_reached_mean": 1.0,
+          "ycorner_flip_hexes_reached_mean": 1.0,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "y_corner_xor": {
+          "density_mean": 0.5057,
+          "lock_frac_mean": 0.9444,
+          "zlib_mean": 0.0532,
+          "centre_flip_hexes_reached_mean": 3.27,
+          "ycorner_flip_hexes_reached_mean": 3.13,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.13,
+            0.13
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.07,
+            0.07
+          ]
+        },
+        "y_corner_maj": {
+          "density_mean": 0.5041,
+          "lock_frac_mean": 0.9933,
+          "zlib_mean": 0.0203,
+          "centre_flip_hexes_reached_mean": 1.0,
+          "ycorner_flip_hexes_reached_mean": 1.0,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "edge_mid_xor": {
+          "density_mean": 0.5038,
+          "lock_frac_mean": 0.9959,
+          "zlib_mean": 0.018,
+          "centre_flip_hexes_reached_mean": 2.0,
+          "ycorner_flip_hexes_reached_mean": 1.0,
+          "centre_flip_per_hex_prob": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ycorner_flip_per_hex_prob": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

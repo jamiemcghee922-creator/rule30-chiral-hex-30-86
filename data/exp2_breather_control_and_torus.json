@@ -1,0 +1,343 @@
+{
+  "test_2a_kill_switch": {
+    "A_L": {
+      "total_core_tests": 68,
+      "n_killed": 61,
+      "n_survived_same": 6,
+      "n_transformed": 1,
+      "bulk_wave_kills_of_16": 1,
+      "table_dx_to_phi0123": {
+        "-8": [
+          "KILLED",
+          "KILLED",
+          "A_L",
+          "KILLED"
+        ],
+        "-7": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "A_L"
+        ],
+        "-6": [
+          "KILLED",
+          "KILLED",
+          "A_L",
+          "KILLED"
+        ],
+        "-5": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-4": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-3": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-2": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-1": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "0": [
+          "KILLED",
+          "KILLED",
+          "S",
+          "KILLED"
+        ],
+        "1": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "2": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "3": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "4": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "5": [
+          "A_L",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "6": [
+          "KILLED",
+          "A_L",
+          "KILLED",
+          "KILLED"
+        ],
+        "7": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "8": [
+          "KILLED",
+          "A_L",
+          "KILLED",
+          "KILLED"
+        ]
+      }
+    },
+    "S": {
+      "total_core_tests": 68,
+      "n_killed": 63,
+      "n_survived_same": 5,
+      "n_transformed": 0,
+      "bulk_wave_kills_of_16": 0,
+      "table_dx_to_phi0123": {
+        "-8": [
+          "KILLED",
+          "S",
+          "KILLED",
+          "KILLED"
+        ],
+        "-7": [
+          "S",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-6": [
+          "KILLED",
+          "S",
+          "KILLED",
+          "KILLED"
+        ],
+        "-5": [
+          "S",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-4": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-3": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-2": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "-1": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "0": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "1": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "2": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "3": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "4": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "5": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "6": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "7": [
+          "KILLED",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ],
+        "8": [
+          "S",
+          "KILLED",
+          "KILLED",
+          "KILLED"
+        ]
+      }
+    }
+  },
+  "test_2b_multi_breather": {
+    "1_breathers": {
+      "n_phase_combos": 4,
+      "lock_mean": 0.7448,
+      "lock_std": 0.0,
+      "all_survived_frac": 1.0,
+      "mean_alive_pairs": 1.0
+    },
+    "2_breathers": {
+      "n_phase_combos": 16,
+      "lock_mean": 0.4922,
+      "lock_std": 0.0,
+      "all_survived_frac": 1.0,
+      "mean_alive_pairs": 2.0
+    },
+    "3_breathers": {
+      "n_phase_combos": 16,
+      "lock_mean": 0.2422,
+      "lock_std": 0.0,
+      "all_survived_frac": 1.0,
+      "mean_alive_pairs": 3.0
+    }
+  },
+  "test_2c_torus": {
+    "A_L": {
+      "none": {
+        "total_lock": 0.9979,
+        "n_hexes_with_boiling": 0,
+        "lock_by_dist": {
+          "d0": 0.9236,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      },
+      "y_corner_xor": {
+        "total_lock": 1.0,
+        "n_hexes_with_boiling": 0,
+        "lock_by_dist": {
+          "d0": 1.0,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      },
+      "y_corner_maj": {
+        "total_lock": 1.0,
+        "n_hexes_with_boiling": 0,
+        "lock_by_dist": {
+          "d0": 1.0,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      },
+      "edge_mid_xor": {
+        "total_lock": 1.0,
+        "n_hexes_with_boiling": 0,
+        "lock_by_dist": {
+          "d0": 1.0,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      }
+    },
+    "S": {
+      "none": {
+        "total_lock": 0.9952,
+        "n_hexes_with_boiling": 1,
+        "lock_by_dist": {
+          "d0": 0.8264,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      },
+      "y_corner_xor": {
+        "total_lock": 1.0,
+        "n_hexes_with_boiling": 0,
+        "lock_by_dist": {
+          "d0": 1.0,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      },
+      "y_corner_maj": {
+        "total_lock": 1.0,
+        "n_hexes_with_boiling": 0,
+        "lock_by_dist": {
+          "d0": 1.0,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      },
+      "edge_mid_xor": {
+        "total_lock": 1.0,
+        "n_hexes_with_boiling": 0,
+        "lock_by_dist": {
+          "d0": 1.0,
+          "d1": 1.0,
+          "d2": 1.0,
+          "d3": 1.0,
+          "d4": 1.0
+        }
+      }
+    }
+  }
+}

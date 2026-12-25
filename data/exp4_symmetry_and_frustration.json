@@ -1,0 +1,52 @@
+{
+  "T1_symmetry_breaking": {
+    "t0_random_transient": {
+      "n_trials": 40,
+      "self_healed_to_zero_frac": 0.0,
+      "other_pairs_broken_frac": 0.35,
+      "pair0_final_imbalance_mean": 0.4148,
+      "pair0_final_imbalance_max": 0.5312,
+      "total_ring_diff_vs_sym_mean": 0.1865
+    },
+    "t256_frozen_stripe": {
+      "n_trials": 40,
+      "self_healed_to_zero_frac": 0.0,
+      "other_pairs_broken_frac": 0.15,
+      "pair0_final_imbalance_mean": 0.416,
+      "pair0_final_imbalance_max": 0.5781,
+      "total_ring_diff_vs_sym_mean": 0.152
+    }
+  },
+  "T4_topological_frustration": {
+    "3arm_30_30_30": {
+      "n_sectors": 3,
+      "lock_frac_mean": 0.0,
+      "lock_frac_std": 0.0,
+      "zlib_mean": 1.0018
+    },
+    "3arm_30_86_54": {
+      "n_sectors": 3,
+      "lock_frac_mean": 0.0,
+      "lock_frac_std": 0.0,
+      "zlib_mean": 0.9277
+    },
+    "3arm_30_86_30_frustrated": {
+      "n_sectors": 3,
+      "lock_frac_mean": 0.8575,
+      "lock_frac_std": 0.0626,
+      "zlib_mean": 0.0534
+    },
+    "4arm_30_86_30_86_even": {
+      "n_sectors": 4,
+      "lock_frac_mean": 0.9825,
+      "lock_frac_std": 0.0803,
+      "zlib_mean": 0.0275
+    },
+    "6arm_30_86_even": {
+      "n_sectors": 6,
+      "lock_frac_mean": 0.9891,
+      "lock_frac_std": 0.0536,
+      "zlib_mean": 0.0211
+    }
+  }
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this note, please cite it as below.
+title: "Chiral Freezing, Sector Valves, Furnace Caging, and Period-4 Seam Breathers in Alternating Rule 30 / Rule 86 Hexagonal Networks"
+authors:
+  - family-names: McGhee
+    given-names: Jamie
+date-released: 2026-12-25
+license: CC-BY-4.0
+type: generic
+abstract: >-
+  A discrete cellular-automaton study of hexagonal rings and a 6x6 periodic
+  hexagonal torus built from Rule 30 and its mirror, Rule 86. Alternating
+  chirality freezes the ring, the three LL seams act as independent one-third
+  valves, a chaotic furnace stays caged on the torus, and the only permanent
+  seam breathers found are two period-4 species on LL seams. No physical claim
+  is made, and no online literature search was run for this note.

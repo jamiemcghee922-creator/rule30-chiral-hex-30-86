@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "chirality": "alt",
+  "seam": "glued",
+  "trials_per_width": 15,
+  "d3_odd_width_65": {"rot3_exact": true, "mirror_exact": true},
+  "by_W": {
+    "32": {"W": 32, "T": 256, "full_ring_period_2_or_4": 13, "trials": 15, "median_freeze_time": 101, "median_freeze_time_over_W": 3.15625, "mean_lock": 0.9677},
+    "64": {"W": 64, "T": 512, "full_ring_period_2_or_4": 14, "trials": 15, "median_freeze_time": 196, "median_freeze_time_over_W": 3.0625, "mean_lock": 0.9804},
+    "128": {"W": 128, "T": 1024, "full_ring_period_2_or_4": 15, "trials": 15, "median_freeze_time": 366, "median_freeze_time_over_W": 2.859375, "mean_lock": 1.0}
+  },
+  "note": "Recorded from src/diag_freeze.py. A trial counts as frozen when the whole ring first repeats with period 2 or period 4."
+}

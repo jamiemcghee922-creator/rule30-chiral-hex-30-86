@@ -1,0 +1,115 @@
+{
+  "verification": {
+    "rule30_c20_exact": true,
+    "kleene_shield_verified": true
+  },
+  "phase2_trial16_p4_offsets": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "LL_census": {
+    "1x2": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "2x1": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "1x4": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "2x3": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "3x2": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "4x1": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "2x5": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "3x4": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "4x3": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "5x2": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "4x5": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    },
+    "5x4": {
+      "n_orbits": 1,
+      "n_boilers": 0,
+      "periods_seen": [
+        1
+      ],
+      "boiler_examples": []
+    }
+  },
+  "RR_census": {}
+}
